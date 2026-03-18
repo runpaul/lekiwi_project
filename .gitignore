@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+*.egg
+
+# Environments
+.env
+venv/
+env/
+
+# Rust / Cargo
+target/
+debug/
+**/*.rs.bk
+
+# MuJoCo
+*.mp4
+
+# YOLO weights
+*.pt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Dora
+out/
+*-graph.html
+
+# UV
+.uv_cache/
+
+# Training outputs
+outputs/
+
+# OS
+.DS_Store

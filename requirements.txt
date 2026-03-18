@@ -1,0 +1,28 @@
+accelerate==1.13.0
+av==15.1.0
+datasets==4.7.0
+diffusers==0.35.2
+einops==0.8.2
+gymnasium==1.2.3
+huggingface-hub==0.35.3
+imageio-ffmpeg==0.6.0
+jax==0.6.2
+jaxlib==0.6.2
+matplotlib==3.10.8
+mujoco-mjx==3.6.0
+mujoco==3.6.0
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+opencv-python==4.13.0.92
+pillow==12.1.1
+pyrender==0.1.45
+pyzmq==27.1.0
+safetensors==0.7.0
+scipy==1.15.3
+torch==2.10.0
+torchvision==0.25.0
+trimesh==4.11.3
+wandb==0.24.2
+# editable installs (local clones)
+# lerobot==0.4.4  (~/lerobot - editable)
+# gym-hil==0.1.13  (~/gym-hil - editable)
